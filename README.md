@@ -1,5 +1,19 @@
-# policydesk
+# PolicyDesk
 
+**Policy decisions in Portuguese, Spanish and English — deterministic rules first, the model only when asked.**
+
+Support policy questions have a correct answer in a document, not a probabilistic one. PolicyDesk runs deterministic rules over the policy text, shows the clause behind each decision, and only calls an LLM when explicitly enabled.
+
+[**Live demo**](https://fishraposo.github.io/policydesk/)
+
+## What you get
+
+- Deterministic rule engine with the cited clause per decision
+- Portuguese, Spanish and English inputs
+- Offline demo — no model call required
+- Opt-in LLM explanations, never the decision itself
+
+---
 **Policy decisions in Portuguese, Spanish and English, with an offline sandbox and opt-in local OpenAI testing.**
 
 **OpenAI integration implemented; live verification and empirical results not yet performed.**
